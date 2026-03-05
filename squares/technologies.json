@@ -1,0 +1,1297 @@
+{
+    "stone_age": {
+        "free": {
+            "fishing": {
+                "description": "Unlocks fishing from fish resource nodes",
+                "requires": []
+            },
+            "hide_working": {
+                "description": "Unlocks the hide clothing type",
+                "requires": []
+            },
+            "wood_working": {
+                "description": "Unlocks chopping down trees",
+                "requires": []
+            },
+            "spear_hunting": {
+                "description": "Unlocks hunting from wildlife resource nodes and the thrusting spear weapon type",
+                "requires": []
+            },
+            "stone_working": {
+                "description": "Unlocks the stone tool type",
+                "requires": []
+            },
+            "bands": {
+                "description": "Unlocks the band group type",
+                "requires": []
+            },
+            "foraging": {
+                "description": "Unlocks collecting from plant resource nodes",
+                "requires": []
+            },
+            "fire": {
+                "description": "Starting technology",
+                "requires": []
+            },
+            "camping": {
+                "description": "Starting technology",
+                "requires": []
+            },
+            "language": {
+                "description": "Starting technology",
+                "requires": []
+            },
+            "tradition": {
+                "description": "Unlocks kin manpower type",
+                "requires": []
+            }
+        },
+        "tier_1": {
+            "dugout_canoes": {
+                "description": "Unlocks embarking for water traversal",
+                "requires": ["fishing", "wood_working"]
+            },
+            "trapping": {
+                "description": "Unlocks trapping from wildlife resource nodes",
+                "requires": ["wood_working"]
+            },
+            "bone_tools": {
+                "description": "Unlocks the bone tool type",
+                "requires": ["stone_working"]
+            },
+            "throwing_spear": {
+                "description": "Unlocks the throwing spear weapon type",
+                "requires": ["spear_hunting"]
+            },
+            "blades": {
+                "description": "Unlocks the knife weapon type and reveals obsidian resource nodes",
+                "requires": ["stone_working"]
+            },
+            "trade": {
+                "description": "Unlocks the group trade functionality",
+                "requires": ["bands"]
+            },
+            "weaving": {
+                "description": "Unlocks the group storage functionality and basket storage type",
+                "requires": ["camping"]
+            },
+            "semi_sedentary_camping": {
+                "description": "Unlocks the group camp functionality",
+                "requires": ["camping"]
+            },
+            "leadership": {
+                "description": "Unlocks the group leadership functionality",
+                "requires": ["language"]
+            },
+            "art": {
+                "description": "Unlocks the production of primitive art",
+                "requires": ["language", "tradition"]
+            },
+            "rituals": {
+                "description": "Unlocks the spirituality menu",
+                "requires": ["tradition"]
+            }
+        },
+        "tier_2": {
+            "tailoring": {
+                "description": "Unlocks the early clothing type",
+                "requires": ["hide_working", "bone_tools"]
+            },
+            "slings": {
+                "description": "Unlocks the sling weapon type",
+                "requires": ["hide_working", "stone_working"]
+            },
+            "bow_and_arrow": {
+                "description": "Unlocks the bow weapon type",
+                "requires": ["bone_tools", "blades"]
+            },
+            "food_drying": {
+                "description": "Extends food expiration",
+                "requires": ["fire", "semi_sedentary_camping"]
+            },
+            "horticulture": {
+                "description": "Unlocks constructing gardens",
+                "requires": ["foraging", "semi_sedentary_camping"]
+            },
+            "pottery": {
+                "description": "Unlocks pottery storage type",
+                "requires": ["fire", "semi_sedentary_camping"]
+            },
+            "social_stratification": {
+                "description": "Unlocks the social menu",
+                "requires": ["semi_sedentary_camping", "leadership"]
+            },
+            "identity": {
+                "description": "Unlocks the culture menu",
+                "requires": ["art"]
+            },
+            "burial": {
+                "description": "Unlocks constructing burial sites",
+                "requires": ["rituals"]
+            }
+        },
+        "tier_3": {
+            "trade_routes": {
+                "description": "Unlocks trading from a distance",
+                "requires": ["trade", "semi_sedentary_camping"]
+            },
+            "surface_mining": {
+                "description": "Reveals surface metal resource nodes",
+                "requires": ["foraging", "stone_working"]
+            },
+            "charcoal_making": {
+                "description": "Unlocks production of charcoal",
+                "requires": ["fire", "semi_sedentary_camping"]
+            },
+            "agriculture": {
+                "description": "Unlocks constructing farms",
+                "requires": ["horticulture"]
+            },
+            "monuments": {
+                "description": "Unlocks constructing monuments",
+                "requires": ["semi_sedentary_camping", "art", "rituals"]
+            },
+            "cults": {
+                "description": "Unlocks religious roles in social menu",
+                "requires": ["social_stratification", "rituals"]
+            }
+        }
+    },
+    "copper_age": {
+        "tier_0": {
+            "specialization": {
+                "description": "Unlocks labor structures and roles in social menu",
+                "requires": ["trade", "social_stratification"]
+            },
+            "metallurgy": {
+                "description": "Reveals copper resource nodes, building the smelter, and unlocks copper production",
+                "requires": ["surface_mining", "charcoal_making", "pottery"]
+            },
+            "fermentation": {
+                "description": "Unlocks breweries and extends food expiration",
+                "requires": ["agriculture"]
+            },
+            "settlements": {
+                "description": "Unlocks converting semi-sedentary camps into permenant settlements",
+                "requires": ["agriculture"]
+            },
+            "chiefdoms": {
+                "description": "Unlocks chief roles in social menu",
+                "requires": ["social_stratification"]
+            },
+            "symbols": {
+                "description": "Unlocks symbols in culture menu",
+                "requires": ["trade_routes", "identity"]
+            }
+        },
+        "tier_1": {
+            "advanced_leatherworking": {
+                "description": "Unlocks leather armor type",
+                "requires": ["tailoring"]
+            },
+            "warriors": {
+                "description": "Unlocks warrior manpower type and honor roles in social menu",
+                "requires": ["specialization"]
+            },
+            "regional_trade": {
+                "description": "Extends trade route range and building roads",
+                "requires": ["trade_routes"]
+            },
+            "smithing": {
+                "description": "Unlocks smith building and copper tool and weapon types types",
+                "requires": ["metallurgy", "specialization"]
+            },
+            "granaries": {
+                "description": "Increases food storage in settlements",
+                "requires": ["settlements"]
+            },
+            "domestication": {
+                "description": "Unlocks domesticating livestock nodes",
+                "requires": ["trapping", "semi_sedentary_camping"]
+            },
+            "luxuries": {
+                "description": "Reveals luxury resource nodes",
+                "requires": ["social_stratification"]
+            },
+            "law": {
+                "description": "Unlocks structures in social menu",
+                "requires": ["social_stratification", "symbols"]
+            },
+            "temples": {
+                "description": "Unlocks building temples",
+                "requires": ["settlements", "cults"]
+            }
+        },
+        "tier_2": {
+            "dyed_clothing": {
+                "description": "Unlocks production of luxury clothing",
+                "requires": ["tailoring", "luxuries"]
+            },
+            "horse_domestication": {
+                "description": "Reveals horse resource nodes",
+                "requires": ["domestication"]
+            },
+            "shields": {
+                "description": "Unlocks wooden shield type",
+                "requires": ["warriors"]
+            },
+            "workshops": {
+                "description": "Unlocks building workshops",
+                "requires": ["specialization"]
+            },
+            "taverns": {
+                "description": "Unlocks tavern building",
+                "requires": ["fermentation", "granaries"]
+            },
+            "plows": {
+                "description": "Increases farm yield",
+                "requires": ["agriculture", "domestication"]
+            },
+            "housing": {
+                "description": "Unlocks housing building",
+                "requires": ["granaries"]
+            },
+            "fortifications": {
+                "description": "Unlocks building early fortifications",
+                "requires": ["settlements"]
+            },
+            "elite_burials": {
+                "description": "Unlocks building elite burial sites",
+                "requires": ["settlements", "luxuries", "burial"]
+            },
+            "priesthood": {
+                "description": "Unlocks priest roles in social menu",
+                "requires": ["law", "temples"]
+            }
+        },
+        "tier_3": {
+            "boats": {
+                "description": "Unlocks boats for embarking and increases fishing production",
+                "requires": ["dugout_canoes"]
+            },
+            "textile_production": {
+                "description": "Unlocks textile workshop building",
+                "requires": ["workshops"]
+            },
+            "standing_army": {
+                "description": "Decreases warrior maintenance cost and unlocks army group",
+                "requires": ["warriors", "workshops"]
+            },
+            "merchants": {
+                "description": "Unlocks merchant roles in social menu and building markets",
+                "requires": ["regional_trade"]
+            },
+            "quarrying": {
+                "description": "Unlocks building quarries",
+                "requires": ["workshops"]
+            },
+            "wheel": {
+                "description": "Extends trade route range and production speed",
+                "requires": ["workshops", "domestication"]
+            },
+            "irrigation": {
+                "description": "Unlocks irrigation project building",
+                "requires": ["workshops", "plows"]
+            },
+            "construction": {
+                "description": "Unlocks the building improved monuments",
+                "requires": ["housing"]
+            },
+            "taxation": {
+                "description": "Unlocks tax collector building",
+                "requires": ["granaries", "law"]
+            },
+            "monarchy": {
+                "description": "Unlocks monarch roles in social menu",
+                "requires": ["chiefdoms", "law"]
+            }
+        }
+    },
+    "bronze_age": {
+        "tier_0": {
+            "composite_bow": {
+                "description": "Unlocks the composite bow weapon type",
+                "requires": ["bow_and_arrow"]
+            },
+            "professional_army": {
+                "description": "Unlocks professional army group, military roles in social menu, and lowers unit maintenance",
+                "requires": ["standing_army"]
+            },
+            "pastorialism": {
+                "description": "Unlocks mobile roles in social menu",
+                "requires": ["domestication"]
+            },
+            "spoked_wheel": {
+                "description": "Extends trade route range and production speed",
+                "requires": ["wheel"]
+            },
+            "casting": {
+                "description": "Increase smith production rate",
+                "requires": ["smithing"]
+            },
+            "urban_planning": {
+                "description": "Unlocks wells",
+                "requires": ["construction"]
+            },
+            "masonry": {
+                "description": "Increases production rate of buildings",
+                "requires": ["construction"]
+            },
+            "diplomacy": {
+                "description": "Allows claiming land and unlocks the diplomacy menu",
+                "requires": ["law"]
+            },
+            "writing": {
+                "description": "Unlocks writing in culture menu",
+                "requires": ["symbols"]
+            }
+        },
+        "tier_1": {
+            "sailing": {
+                "description": "Unlocks sail boats for embarking and increases fishing production",
+                "requires": ["boats", "textile_production"]
+            },
+            "luxury_production": {
+                "description": "Unlocks glassware, jewelry, silk, and textile buildings if near the proper resource node",
+                "requires": ["workshops"]
+            },
+            "levys": {
+                "description": "Unlocks levy manpower type",
+                "requires": ["warriors", "law"]
+            },
+            "chariots": {
+                "description": "Unlocks chariot mount",
+                "requires": ["spoked_wheel", "horse_domestication"]
+            },
+            "alloying": {
+                "description": "Reveals tin resource nodes and unlocks bronze production and bronze tool and weapon types",
+                "requires": ["casting", "regional_trade"]
+            },
+            "palaces": {
+                "description": "Unlocks palace building",
+                "requires": ["urban_planning", "luxuries"]
+            },
+            "bureaucracy": {
+                "description": "Unlocks classical structures in social menu and increases taxation efficiency",
+                "requires": ["writing"]
+            },
+            "religion": {
+                "description": "Unlocks shrine building and relious beliefs in culture menu",
+                "requires": ["writing", "temples"]
+            }
+        },
+        "tier_2": {
+            "lamellar_armor": {
+                "description": "Unlocks bronze armor type and lamellar armor category",
+                "requires": ["advanced_leatherworking", "alloying"]
+            },
+            "tack_and_harness": {
+                "description": "Increases chariot and mounted unit speed and effectiveness",
+                "requires": ["advanced_leatherworking", "casting"]
+            },
+            "mercenaries": {
+                "description": "Unlocks mercenary manpower category",
+                "requires": ["professional_army"]
+            },
+            "naval_trade": {
+                "description": "Unlocks trade routes over sea",
+                "requires": ["sailing", "merchants"]
+            },
+            "siegecraft": {
+                "description": "Unlocks siege equipment including the siege tower and battering ram",
+                "requires": ["workshops"]
+            },
+            "terraces": {
+                "description": "Unlocks terrace farm building",
+                "requires": ["irrigation", "construction"]
+            },
+            "city_walls": {
+                "description": "Unlocks city walls building",
+                "requires": ["fortifications"]
+            },
+            "flood_control": {
+                "description": "Unlocks levee and canal buildings",
+                "requires": ["irrigation", "construction"]
+            },
+            "record_keeping": {
+                "description": "Increases taxation efficiency",
+                "requires": ["bureaucracy"]
+            },
+            "administration": {
+                "description": "Unlocks ministry building and imperial structures in social menu",
+                "requires": ["diplomacy", "bureaucracy"]
+            },
+            "calendar": {
+                "description": "Improves farm yields and unlocks religious holidays",
+                "requires": ["writing", "religion"]
+            }
+        },
+        "tier_3": {
+            "galleys": {
+                "description": "Unlocks galley",
+                "requires": ["sailing"]
+            },
+            "mounted_warfare": {
+                "description": "Unlocks horse mount",
+                "requires": ["horse_domestication", "tack_and_harness"]
+            },
+            "mathematics": {
+                "description": "Increases trade and construction efficiency",
+                "requires": ["regional_trade", "record_keeping"]
+            },
+            "cast_iron": {
+                "description": "Reveals iron resource nodes",
+                "requires": ["smithing"]
+            },
+            "bloomeries": {
+                "description": "Reveals iron resource nodes and unlocks the bloomery building",
+                "requires": ["smithing"]
+            },
+            "citadels": {
+                "description": "Unlocks citadel building",
+                "requires": ["city_walls", "construction"]
+            },
+            "engineering": {
+                "description": "Makes siege equipment more effective",
+                "requires": ["construction", "bureaucracy"]
+            },
+            "treaties": {
+                "description": "Unlocks vassals and tributaries",
+                "requires": ["diplomacy", "record_keeping"]
+            },
+            "standardization": {
+                "description": "Improves taxation efficiency",
+                "requires": ["record_keeping"]
+            },
+            "astronomy": {
+                "description": "Allows building observatories",
+                "requires": ["calendar"]
+            }
+        }
+    },
+    "iron_age": {
+        "tier_0": {
+            "celestial_navigation": {
+                "description": "Increases naval group speed and trade efficiency",
+                "requires": ["sailing", "astronomy"]
+            },
+            "crossbow": {
+                "description": "Unlocks crossbow weapon type",
+                "requires": ["advanced_leatherworking", "alloying"]
+            },
+            "currency": {
+                "description": "Increases trade and taxation efficiency",
+                "requires": ["regional_trade", "standardization"]
+            },
+            "iron_working": {
+                "description": "Unlocks forge building and iron tools, weapons, and armor types",
+                "requires": ["workshops"],
+                "requires_or": ["cast_iron", "bloomeries"]
+            },
+            "paved_roads": {
+                "description": "Improves road travel speed",
+                "requires": ["urban_planning", "engineering"]
+            },
+            "archives": {
+                "description": "Unlocks building archives",
+                "requires": ["construction", "record_keeping"]
+            },
+            "legal_code": {
+                "description": "Unlocks iron age structures for social menu",
+                "requires": ["record_keeping", "standardization"]
+            },
+            "logistics": {
+                "description": "Decreases army maintenance",
+                "requires": ["engineering", "standardization"]
+            },
+            "poetry": {
+                "description": "Unlocks poets",
+                "requires": ["writing"]
+            }
+        },
+        "tier_1": {
+            "advanced_tack": {
+                "description": "Increases horse mount speed",
+                "requires": ["tack_and_harness", "iron_working"]
+            },
+            "drill": {
+                "description": "Unlocks discipline mechanic for groups",
+                "requires": ["professional_army", "legal_code"]
+            },
+            "estates": {
+                "description": "Unlocks estate building",
+                "requires": ["legal_code"]
+            },
+            "water_works": {
+                "description": "Unlocks building sewers",
+                "requires": ["urban_planning", "engineering"]
+            },
+            "politics": {
+                "description": "Unlocks democratic, republic, and oligarchic structures in social menu",
+                "requires": ["legal_code"]
+            },
+            "provinces": {
+                "description": "Unlocks organizing territory into provinces",
+                "requires": ["legal_code", "logistics"]
+            },
+            "theology": {
+                "description": "Unlocks iron age religious beliefs",
+                "requires": ["religion"]
+            }
+        },
+        "tier_2": {
+            "naval_warfare": {
+                "description": "Unlocks ramming ships",
+                "requires": ["galleys", "drill"]
+            },
+            "elephants": {
+                "description": "Unlocks elephant mount type",
+                "requires": ["domestication", "drill", "logistics"]
+            },
+            "conscription": {
+                "description": "Unlocks concripted manpower type",
+                "requires": ["levys", "drill"]
+            },
+            "minting": {
+                "description": "Unlocks mint building",
+                "requires": ["iron_working"]
+            },
+            "mining": {
+                "description": "Reveals deep resource nodes",
+                "requires": ["iron_working"]
+            },
+            "forts": {
+                "description": "Unlocks claiming land without a settlement",
+                "requires": ["provinces", "diplomacy"]
+            },
+            "philosophy": {
+                "description": "Unlocks philosophers",
+                "requires": ["writing", "politics"]
+            },
+            "drama": {
+                "description": "Unlocks amphitheater building",
+                "requires": ["writing", "politics"]
+            },
+            "civil_service": {
+                "description": "Increase stability and tax collection efficiency",
+                "requires": ["provinces", "currency"]
+            },
+            "state_religion": {
+                "description": "Unlocks state religious buildings, state religion structures and roles, and religious beliefs",
+                "requires": ["legal_code", "theology"]
+            }
+        },
+        "tier_3": {
+            "shipwrights": {
+                "description": "Unlocks the shipyard building",
+                "requires": ["sailing", "currency"]
+            },
+            "cavalry": {
+                "description": "Unlocks cavalry mount",
+                "requires": ["advanced_tack", "drill"]
+            },
+            "crucible_steel": {
+                "description": "Increases production rates",
+                "requires": ["iron_working"]
+            },
+            "chainmail": {
+                "description": "Unlocks chainmail armor type",
+                "requires": ["iron_working"]
+            },
+            "military_doctrine": {
+                "description": "Unlocks group formations",
+                "requires": ["currency", "drill"]
+            },
+            "advanced_siegecraft": {
+                "description": "Unlocks onagers and ballista",
+                "requires": ["iron_working", "mathematics", "engineering"]
+            },
+            "public_works": {
+                "description": "Unlocks bridges and decreases road maintenance",
+                "requires": ["paved_roads", "civil_service"]
+            },
+            "natural_philosophy": {
+                "description": "Unlocks ",
+                "requires": ["mathematics", "philosophy", "astronomy"]
+            },
+            "historiography": {
+                "description": "Increase stability and give diplomacy bonus",
+                "requires": ["philosophy"]
+            },
+            "imperialism": {
+                "description": "Increases stability",
+                "requires": ["advanced_tack", "provinces"]
+            },
+            "astronomical_calendar": {
+                "description": "Increases crop production yields and unlocks new religious holidays",
+                "requires": ["religion", "calendar", "astronomy"]
+            }
+        }
+    },
+    "classical_age": {
+        "tier_0": {
+            "optics": {
+                "description": "Increases sight range",
+                "requires": ["natural_philosophy", "astronomy"]
+            },
+            "waterwheels": {
+                "description": "Unlocks waterwheel building",
+                "requires": ["public_works"]
+            },
+            "spear_formations": {
+                "description": "Unlocks new spear formations",
+                "requires": ["military_doctrine"]
+            },
+            "carburization": {
+                "description": "Unlocks carburization furnace",
+                "requires": ["iron_working"]
+            },
+            "aqueducts": {
+                "description": "Unlocks aqueduct building",
+                "requires": ["public_works", "water_works"]
+            },
+            "citizenship": {
+                "description": "Unlocks classical age citizen structures",
+                "requires": ["politics", "civil_service"]
+            },
+            "abstract_mathematics": {
+                "description": "Increases production rates and scientific discovery chances",
+                "requires": ["mathematics", "natural_philosophy"]
+            },
+            "strategy": {
+                "description": "Increases troop movement speed and unlocks new group formations",
+                "requires": ["military_doctrine", "historiography"]
+            },
+            "cartography": {
+                "description": "Allows discovered tiles to stay revealed",
+                "requires": ["civil_service", "astronomy"]
+            }
+        },
+        "tier_1": {
+            "harbors": {
+                "description": "Unlocks harbor building",
+                "requires": ["shipwrights", "naval_trade"]
+            },
+            "cavalry_doctrine": {
+                "description": "Unlocks cavalry formations",
+                "requires": ["cavalry", "military_doctrine"]
+            },
+            "wheelbarrow": {
+                "description": "Increases agriculture yields",
+                "requires": ["wheel", "logistics"]
+            },
+            "steel_working": {
+                "description": "Unlocks steel armor, weapon, and tool types",
+                "requires_or": ["crucible_steel", "carburization"]
+            },
+            "treasury": {
+                "description": "Unlocks treasury building in capital",
+                "requires": ["currency"]
+            },
+            "architecture": {
+                "description": "Unlocks great monument building",
+                "requires": ["masonry", "civil_service"]
+            },
+            "academies": {
+                "description": "Unlocks academy building",
+                "requires": ["natural_philosophy"]
+            },
+            "divine_right": {
+                "description": "Unlocks divine right roles in social menu",
+                "requires": ["monarchy", "theology"]
+            },
+            "clergy": {
+                "description": "Unlocks classical religious buildings and clergy roles for social menu",
+                "requires": ["theology"]
+            }
+        },
+        "tier_2": {
+            "professional_navy": {
+                "description": "Unlocks fleet groups",
+                "requires": ["naval_warfare", "military_doctrine", "harbors"]
+            },
+            "advanced_fortifications": {
+                "description": "Unlocks building advanced city walls",
+                "requires": ["architecture", "city_walls"]
+            },
+            "mobilization": {
+                "description": "Unlocks mass infantry manpower type",
+                "requires": ["conscription", "military_doctrine"]
+            },
+            "civic_sculpture": {
+                "description": "Unlocks sculpture building",
+                "requires": ["architecture", "citizenship"]
+            },
+            "medicine": {
+                "description": "Unlocks infirmary building",
+                "requires": ["natural_philosophy", "public_works"]
+            },
+            "trigonometry": {
+                "description": "Increases siege weapon effectiveness",
+                "requires": ["natural_philosophy"]
+            },
+            "civics": {
+                "description": "Increases government capacity and unlocks government social structures",
+                "requires": ["politics"]
+            },
+            "scholarly_tradition": {
+                "description": "Unlocks scholar roles in social menu and increases discovery chances",
+                "requires": ["academies"]
+            },
+            "missionaries": {
+                "description": "Unlocks missionary group",
+                "requires": ["theology"]
+            }
+        },
+        "tier_3": {
+            "naval_logistics": {
+                "description": "Increases naval group capacity and speed",
+                "requires": ["professional_navy", "treasury"]
+            },
+            "heavy_cavalry": {
+                "description": "Unlocks armored mounts",
+                "requires": ["cavalry_doctrine", "steel_working"]
+            },
+            "tactics": {
+                "description": "Unlocks cohort formation",
+                "requires": ["military_doctrine", "strategy"]
+            },
+            "heavy_infantry_formations": {
+                "description": "Unlocks heavy infantry formations",
+                "requires": ["military_doctrine", "steel_working", "civil_service"]
+            },
+            "baths": {
+                "description": "Unlocks bathhouse building",
+                "requires": ["aqueducts", "architecture"]
+            },
+            "finance": {
+                "description": "Unlocks loans",
+                "requires": ["treasury", "politics"]
+            },
+            "public_games": {
+                "description": "Unlocks arena building",
+                "requires": ["architecture", "citizenship"]
+            },
+            "propaganda": {
+                "description": "Increases stability",
+                "requires": ["strategy", "civics"]
+            },
+            "contracts": {
+                "description": "Increases tax efficiency",
+                "requires": ["civics", "treasury"]
+            },
+            "surveying": {
+                "description": "Improves building production, increases unit field of view",
+                "requires": ["cartography", "trigonometry"]
+            }
+        }
+    },
+    "medieval_age": {
+        "tier_0": {
+            "compass": {
+                "description": "Increases naval group speed and trade efficiency",
+                "requires": ["celestial_navigation"]
+            },
+            "stirrups": {
+                "description": "Increases horse mount speed",
+                "requires": ["cavalry_doctrine"]
+            },
+            "vaulted_architecture": {
+                "description": "Unlocks advanced religious buildings and palaces",
+                "requires": ["architecture", "trigonometry"]
+            },
+            "chemistry": {
+                "description": "Increases production rates",
+                "requires": ["natural_philosophy"]
+            },
+            "paper": {
+                "description": "Increases production rates and scientific discovery chances",
+                "requires": ["record_keeping"]
+            },
+            "guilds": {
+                "description": "Unlocks guild structures in social menu",
+                "requires": ["finance", "contracts"]
+            },
+            "decentralization": {
+                "description": "Unlocks decentralized, feudal, and aristocratic structures in social menu",
+                "requires": ["estates", "contracts"]
+            },
+            "honor_code": {
+                "description": "Unlocks martial roles in social menu",
+                "requires": ["heavy_cavalry", "contracts"]
+            },
+            "patronage": {
+                "description": "Unlocks scientific investment functionality",
+                "requires": ["finance", "academies", "contracts"]
+            },
+            "centralization": {
+                "description": "Unlocks centralized structures in social menu",
+                "requires": ["civics"]
+            }
+            
+        },
+        "tier_1": {
+            "naval_engineering": {
+                "description": "Unlocks medieval ships",
+                "requires": ["naval_logistics", "chemistry"]
+            },
+            "knighthood": {
+                "description": "Unlocks knight manpower type",
+                "requires": ["stirrups", "honor_code"]
+            },
+            "porceline": {
+                "description": "Unlocks poreceline workshop if near the proper resource node",
+                "requires": ["luxury_production", "chemistry"]
+            },
+            "gambeson": {
+                "description": "Unlocks gambeson armor category and type",
+                "requires": ["guilds"]
+            },
+            "trebuchets": {
+                "description": "Unlocks trebuchet siege equipment",
+                "requires": ["advanced_siegecraft", "trigonometry"]
+            },
+            "machinery": {
+                "description": "Increases production rate",
+                "requires": ["trigonometry", "guilds"]
+            },
+            "manorialism": {
+                "description": "Unlocks manor building",
+                "requires": ["decentralization"]
+            },
+            "hospitals": {
+                "description": "Unlocks hospital building",
+                "requires": ["guilds", "chemistry", "medicine"]
+            },
+            "scholasticism": {
+                "description": "Improves discovery chances and unlocks scientific religious beliefs",
+                "requires": ["theology"]
+            },
+            "examinations": {
+                "description": "Increases discovery chances and unlocks scientific structures in social menu",
+                "requires": ["centralization", "scholarly_tradition"]
+            },
+            "monasteries": {
+                "description": "Unlocks monastery building and monk roles in social menu",
+                "requires": ["theology"]
+            }
+        },
+        "tier_2": {
+            "lateen_sails": {
+                "description": "Unlocks advanced medieval ships, improves trade efficiency, and improves fleet group speed",
+                "requires": ["naval_engineering", "guilds"]
+            },
+            "longbow": {
+                "description": "Unlocks longbow weapon type",
+                "requires": ["composite_bow", "military_doctrine"]
+            },
+            "pike_formations": {
+                "description": "Unlocks pike weapon and pike formations",
+                "requires": ["knighthood", "heavy_infantry_formations"]
+            },
+            "banking": {
+                "description": "Unlocks bank building",
+                "requires": ["guilds"]
+            },
+            "castles": {
+                "description": "Unlocks castle building",
+                "requires": ["decentralization"]
+            },
+            "windmills": {
+                "description": "Unlocks windmill building",
+                "requires": ["machinery"]
+            },
+            "algebra": {
+                "description": "Increases discovery chances",
+                "requires": ["abstract_mathematics"],
+                "requires_or": ["patronage", "scholasticism", "examinations"]
+            },
+            "standing_bureaucracy": {
+                "description": "Increases stability",
+                "requires": ["centralization"]
+            },
+            "confederations": {
+                "description": "Unlocks confederation structures in social menu",
+                "requires": ["decentralization", "guilds"]
+            }
+        },
+        "tier_3": {
+            "charting": {
+                "description": "Improves fleet travel speed in deep ocean",
+                "requires": ["compass", "cartography"]
+            },
+            "professional_infantry": {
+                "description": "Unlocks professional infantry manpower type",
+                "requires": ["pike_formations"],
+                "requires_or": ["castles", "standing_bureaucracy"]
+            },
+            "plate_armor": {
+                "description": "Unlocks plate armor type",
+                "requires": ["steel_working", "guilds"]
+            },
+            "gunpowder": {
+                "description": "Unlocks early cannons",
+                "requires": ["chemistry", "paper", "steel_working"]
+            },
+            "printing": {
+                "description": "Increases production rate and increases discovery chance",
+                "requires": ["paper", "guilds"]
+            },
+            "companies": {
+                "description": "Unlocks company structure in social menu and exchange building",
+                "requires": ["banking", "contracts"]
+            },
+            "assemblies": {
+                "description": "Unlocks new assembly structures in social menu",
+                "requires": ["paper"],
+                "requires_or": ["guilds", "decentralization", "centralization"]
+            },
+            "physics": {
+                "description": "Increases discovery chances and increases siege equipment effectiveness",
+                "requires": ["algebra"]
+            },
+            "university": {
+                "description": "Unlocks university building",
+                "requires": ["paper", "algebra"]
+            },
+            "crop_rotation": {
+                "description": "Improves farm yields",
+                "requires": ["windmills", "contracts"]
+            }
+        }
+    },
+    "renaissance_age": {
+        "tier_0": {
+            "square_rigging": {
+                "description": "Unlocks deep ocean ships",
+                "requires": ["charting", "lateen_sails"]
+            },
+            "artillery_doctrine": {
+                "description": "Unlocks artillery formations and improves cannon effectiveness",
+                "requires": ["professional_infantry", "algebra", "gunpowder"]
+            },
+            "firearms": {
+                "description": "Unlocks hand cannon weapon type",
+                "requires": ["professional_infantry", "gunpowder"]
+            },
+            "bookkeeping": {
+                "description": "Increases company revenue and tax efficiency",
+                "requires": ["printing", "banking"]
+            },
+            "economics": {
+                "description": "Improves company revenue, unlocks trade policies, and unlocks commercial structures in social menu",
+                "requires": ["companies", "universities"]
+            },
+            "clock_making": {
+                "description": "Improves production efficiency",
+                "requires": ["guilds", "physics"]
+            },
+            "printing_press": {
+                "description": "Unlocks printing press building",
+                "requires": ["printing", "machinery"]
+            },
+            "linear_perspective": {
+                "description": "Unlocks grand buildings",
+                "requires": ["algebra", "patronage"]
+            },
+            "commissions": {
+                "description": "Unlocks the ability to purchase buildings and commission",
+                "requires": ["paper", "contracts"]
+            }
+        },
+        "tier_1": {
+            "exploration": {
+                "description": "Increases ship sight range and travel speed, unlocks exploration group type",
+                "requires": ["square_rigging", "companies"]
+            },
+            "armories": {
+                "description": "Unlocks armory building",
+                "requires": ["artillery_doctrine", "forts"]
+            },
+            "muskets": {
+                "description": "Unlocks musket weapon type",
+                "requires": ["firearms", "physics"]
+            },
+            "firearm_drill": {
+                "description": "Increases firearm fire speed",
+                "requires": ["firearms"]
+            },
+            "mercantilism": {
+                "description": "Unlocks mercantilism trade policy",
+                "requires": ["economics", "standing_bureaucracy"]
+            },
+            "neo_classical_architecture": {
+                "description": "Increases building culture stats",
+                "requires": ["vaulted_architecture", "linear_perspective"]
+            },
+            "humanism": {
+                "description": "Unlocks humanistic structures in the social menu",
+                "requires": ["assemblies", "printing_press", "universities"]
+            },
+            "vernacular_scripture": {
+                "description": "Increases discovery chances and religious structures in social menu",
+                "requires": ["printing_press", "commissions"]
+            },
+            "oil_painting": {
+                "description": "Unlocks commission great painting",
+                "requires": ["chemistry", "linear_perspective", "commissions"]
+            }
+        },
+        "tier_2": {
+            "colonialism": {
+                "description": "Unlocks the colonial headquarters building",
+                "requires": ["exploration", "mercantilism"]
+            },
+            "naval_artillery": {
+                "description": "Unlocks the frigate",
+                "requires": ["square_rigging", "artillery_doctrine"]
+            },
+            "global_trade": {
+                "description": "Increases trade range and trade efficiency",
+                "requires": ["exploration", "companies"]
+            },
+            "cuirassiers": {
+                "description": "Unlocks firearms on mounts and cuirassier formations",
+                "requires": ["stirrups", "firearm_drill"]
+            },
+            "firearm_formations": {
+                "description": "Unlocks renaissance firearm formations",
+                "requires": ["muskets", "firearm_drill"]
+            },
+            "state_finance": {
+                "description": "Unlocks central bank building",
+                "requires": ["bookkeeping", "economics"]
+            },
+            "manufacturies": {
+                "description": "Unlocks manufactury building",
+                "requires": ["machinery", "economics"]
+            },
+            "bastions": {
+                "description": "Unlocks bastion building",
+                "requires": ["armories", "forts"]
+            },
+            "anatomy": {
+                "description": "Increases health of settlements",
+                "requires": ["universities"]
+            },
+            "religious_consolidation": {
+                "description": "Unlock state religion structures in social menu",
+                "requires": ["vernacular_scripture", "standing_bureaucracy"]
+            },
+            "devotionals": {
+                "description": "Unlock devotional religion structures in social menu",
+                "requires": ["vernacular_scripture", "assemblies"]
+            }
+        },
+        "tier_3": {
+            "ballistics": {
+                "description": "Increases artillery effectiveness",
+                "requires": ["artillery_doctrine", "firearm_drill"]
+            },
+            "maritime_empire": {
+                "description": "Unlocks maritime structures in social menu",
+                "requires_or": ["colonialism", "global_trade"]
+            },
+            "regiments": {
+                "description": "Unlocks regiment formations and increases army group movement speed",
+                "requires": ["artillery_doctrine", "cuirassiers", "firearm_formations"]
+            },
+            "statistical_administration": {
+                "description": "Unlocks renaissance era centralized structures and roles for social menu",
+                "requires": ["centralization"]
+            },
+            "scientific_instruments": {
+                "description": "Increases scientific discover chances",
+                "requires": ["clock_making", "universities"]
+            },
+            "theatres": {
+                "description": "Unlocks theatre building",
+                "requires": ["printing_press", "commissions"]
+            },
+            "realism": {
+                "description": "Unlocks sculpture commission",
+                "requires": ["anatomy", "commissions", "civic_sculpture"]
+            },
+            "tolerance": {
+                "description": "Unlocks religious tolerance structures in social menu",
+                "requires": ["vernacular_scripture", "humanism"]
+            }
+        }
+    },
+    "enlightenment_age": {
+        "tier_0": {
+            "capitalism": {
+                "description": "Unlocks free trade policy",
+                "requires": ["assemblies"]
+            },
+            "empirical_inquiry": {
+                "description": "Vastly increases scientific discovery chance",
+                "requires": ["universities"]
+            },
+            "calculus": {
+                "description": "Increases discovery chances and increases building rate",
+                "requires": ["physics", "universities"]
+            },
+            "secularism": {
+                "description": "Unlocks secular structures in social menu",
+                "requires": ["tolerance"]
+            }
+        },
+        "tier_1": {
+            "congress": {
+                "description": "Unlocks congress structures in social menu",
+                "requires": ["neo_classical_architecture", "humanism", "civics"]
+            },
+            "museums": {
+                "description": "Unlocks museum building",
+                "requires": ["exploration", "universities"]
+            },
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    },
+    "industrial_age": {
+        "tier_0": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_1": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    },
+    "machine_age": {
+        "tier_0": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_1": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    },
+    "nuclear_age": {
+        "tier_0": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_1": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    },
+    "information_age": {
+        "tier_0": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_1": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    },
+    "future_age": {
+        "tier_0": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_1": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_2": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        },
+        "tier_3": {
+            "": {
+                "description": "",
+                "requires": [""]
+            }
+        }
+    }
+}

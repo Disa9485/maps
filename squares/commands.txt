@@ -1,0 +1,6 @@
+cmake .. 
+cmake --build . --config Debug
+.\Debug\OpenGLTest.exe
+
+cmake --build .. --config Debug --clean-first && OpenGLTest.exe
+cmake --build .. --config Release --clean-first && blob.exe
